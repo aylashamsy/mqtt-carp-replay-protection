@@ -1,0 +1,5 @@
+round_id,scenario,mqtt_topic,nonce,message_timestamp,sent_at_utc,payload_size_bytes
+round-001,fresh,iot/device/command/round-001/fresh,36791e1c-4ade-4b00-bbcb-c7077498f6f8,1794831167,2026-11-16T12:12:47.721031+00:00,166
+round-001,replay,iot/device/command/round-001/replay,36791e1c-4ade-4b00-bbcb-c7077498f6f8,1794831167,2026-11-16T12:12:48.221947+00:00,166
+round-001,tampered,iot/device/command/round-001/tampered,36791e1c-4ade-4b00-bbcb-c7077498f6f8,1794831167,2026-11-16T12:12:48.723995+00:00,167
+round-001,expired,iot/device/command/round-001/expired,74739d1e-a7c4-4798-a884-11e0d3a41325,1794831049,2026-11-16T12:12:49.225711+00:00,166

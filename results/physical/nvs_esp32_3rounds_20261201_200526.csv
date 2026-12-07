@@ -1,0 +1,13 @@
+timestamp_utc,round_id,scenario,decision,reason,processing_time_ms,payload_size_bytes,mqtt_topic,command,nonce,device_state,expected_decision,passed
+2026-12-01T16:35:31.190027+00:00,round-001,fresh,ACCEPTED,valid_command,5.459,227,iot/device/command/physical/esp32,DEVICE_ON,52c8fc78-1588-4b0e-bc06-406ad59166ef,ON,ACCEPTED,True
+2026-12-01T16:35:31.430014+00:00,round-001,replay,REJECTED,duplicate_nonce,1.608,227,iot/device/command/physical/esp32,DEVICE_ON,52c8fc78-1588-4b0e-bc06-406ad59166ef,ON,REJECTED,True
+2026-12-01T16:35:31.681457+00:00,round-001,invalid_hmac,REJECTED,invalid_hmac,1.48,228,iot/device/command/physical/esp32,DEVICE_OFF,52c8fc78-1588-4b0e-bc06-406ad59166ef,ON,REJECTED,True
+2026-12-01T16:35:31.972188+00:00,round-001,expired_or_future,REJECTED,timestamp_out_of_range,1.497,227,iot/device/command/physical/esp32,DEVICE_ON,4e066146-e229-4e36-9e19-c65467490e27,ON,REJECTED,True
+2026-12-01T16:35:32.471379+00:00,round-002,fresh,ACCEPTED,valid_command,3.368,228,iot/device/command/physical/esp32,DEVICE_OFF,a645f36e-b8c6-422b-9b48-a8c4fad063b8,OFF,ACCEPTED,True
+2026-12-01T16:35:32.495062+00:00,round-002,replay,REJECTED,duplicate_nonce,1.606,228,iot/device/command/physical/esp32,DEVICE_OFF,a645f36e-b8c6-422b-9b48-a8c4fad063b8,OFF,REJECTED,True
+2026-12-01T16:35:32.686424+00:00,round-002,invalid_hmac,REJECTED,invalid_hmac,1.48,227,iot/device/command/physical/esp32,DEVICE_ON,a645f36e-b8c6-422b-9b48-a8c4fad063b8,OFF,REJECTED,True
+2026-12-01T16:35:32.934976+00:00,round-002,expired_or_future,REJECTED,timestamp_out_of_range,1.497,228,iot/device/command/physical/esp32,DEVICE_OFF,52a59bb6-fdbd-409d-8259-508c0d50eae5,OFF,REJECTED,True
+2026-12-01T16:35:33.697257+00:00,round-003,fresh,ACCEPTED,valid_command,3.476,227,iot/device/command/physical/esp32,DEVICE_ON,ee9f0dde-58f0-4577-9b26-5c9ec5611c23,ON,ACCEPTED,True
+2026-12-01T16:35:33.932984+00:00,round-003,replay,REJECTED,duplicate_nonce,1.613,227,iot/device/command/physical/esp32,DEVICE_ON,ee9f0dde-58f0-4577-9b26-5c9ec5611c23,ON,REJECTED,True
+2026-12-01T16:35:34.188739+00:00,round-003,invalid_hmac,REJECTED,invalid_hmac,1.574,228,iot/device/command/physical/esp32,DEVICE_OFF,ee9f0dde-58f0-4577-9b26-5c9ec5611c23,ON,REJECTED,True
+2026-12-01T16:35:34.213933+00:00,round-003,expired_or_future,REJECTED,timestamp_out_of_range,1.505,227,iot/device/command/physical/esp32,DEVICE_ON,c99c5d5a-7a59-47de-9da3-7d9b6f695b3d,ON,REJECTED,True

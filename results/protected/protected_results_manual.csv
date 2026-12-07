@@ -1,0 +1,15 @@
+timestamp_utc,scenario,decision,reason,processing_time_ms,payload_size_bytes
+2026-11-16T11:25:50.474410+00:00,fresh,ACCEPTED,valid_command,1.0093,167
+2026-11-16T11:26:11.839844+00:00,invalid_hmac,REJECTED,invalid_hmac,1.2738,167
+2026-11-16T11:33:13.271717+00:00,fresh,ACCEPTED,valid_command,0.3418,166
+2026-11-16T11:33:13.773563+00:00,replay,REJECTED,duplicate_nonce,0.3158,166
+2026-11-16T11:33:14.276927+00:00,invalid_hmac,REJECTED,invalid_hmac,0.5744,167
+2026-11-16T11:33:14.778296+00:00,expired_or_future,REJECTED,timestamp_out_of_range,0.2885,166
+2026-11-16T11:38:11.127552+00:00,fresh,ACCEPTED,valid_command,0.4442,166
+2026-11-16T11:38:11.628850+00:00,replay,REJECTED,duplicate_nonce,0.3121,166
+2026-11-16T11:38:12.129557+00:00,invalid_hmac,REJECTED,invalid_hmac,0.238,167
+2026-11-16T11:38:12.671244+00:00,expired_or_future,REJECTED,timestamp_out_of_range,21.7351,166
+2026-11-16T11:47:54.623200+00:00,fresh,ACCEPTED,valid_command,1.7626,166
+2026-11-16T11:47:55.120404+00:00,replay,REJECTED,duplicate_nonce,0.2321,166
+2026-11-16T11:47:55.641760+00:00,invalid_hmac,REJECTED,invalid_hmac,14.7755,167
+2026-11-16T11:47:56.131951+00:00,expired_or_future,REJECTED,timestamp_out_of_range,0.3245,166

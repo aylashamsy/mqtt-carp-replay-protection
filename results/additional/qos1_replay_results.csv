@@ -1,0 +1,3 @@
+"timestamp_utc","scenario","decision","reason","processing_time_ms","payload_size_bytes","mqtt_topic"
+"2026-11-16T15:30:58.557725+00:00","fresh","ACCEPTED","valid_command","0.1423","173","iot/device/command/qos1/replay-test"
+"2026-11-16T15:30:59.058798+00:00","replay","REJECTED","duplicate_nonce","0.0822","173","iot/device/command/qos1/replay-test"

@@ -1,0 +1,2 @@
+timestamp_utc,scenario,decision,reason,processing_time_ms,payload_size_bytes,mqtt_topic
+2026-11-16T15:25:30.155129+00:00,fresh,ACCEPTED,valid_command,0.2055,166,iot/device/command

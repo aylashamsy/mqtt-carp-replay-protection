@@ -1,0 +1,13 @@
+round_id,scenario,mqtt_topic,nonce,message_timestamp,sent_at_utc,payload_size_bytes
+round-001,fresh,iot/device/command/experiment-v3/round-001,f05cd2e9-a2b7-492d-be61-216364a67693,1794847125,2026-11-16T16:38:45.598008+00:00,227
+round-001,replay,iot/device/command/experiment-v3/round-001,f05cd2e9-a2b7-492d-be61-216364a67693,1794847125,2026-11-16T16:38:45.649648+00:00,227
+round-001,tampered,iot/device/command/experiment-v3/round-001,f05cd2e9-a2b7-492d-be61-216364a67693,1794847125,2026-11-16T16:38:45.700340+00:00,228
+round-001,expired,iot/device/command/experiment-v3/round-001,40a3af49-9cfa-476e-aeaf-2708654cdef5,1794847005,2026-11-16T16:38:45.751598+00:00,227
+round-002,fresh,iot/device/command/experiment-v3/round-002,7e514c1f-6cb1-4f32-b7b3-4d0fd6735d65,1794847125,2026-11-16T16:38:45.802700+00:00,227
+round-002,replay,iot/device/command/experiment-v3/round-002,7e514c1f-6cb1-4f32-b7b3-4d0fd6735d65,1794847125,2026-11-16T16:38:45.853553+00:00,227
+round-002,tampered,iot/device/command/experiment-v3/round-002,7e514c1f-6cb1-4f32-b7b3-4d0fd6735d65,1794847125,2026-11-16T16:38:45.906703+00:00,228
+round-002,expired,iot/device/command/experiment-v3/round-002,c326493d-7e6e-42b2-96a0-06d558129f0b,1794847005,2026-11-16T16:38:45.957951+00:00,227
+round-003,fresh,iot/device/command/experiment-v3/round-003,64f6c951-881d-447d-a8d8-4ee39129fbbf,1794847126,2026-11-16T16:38:46.009404+00:00,227
+round-003,replay,iot/device/command/experiment-v3/round-003,64f6c951-881d-447d-a8d8-4ee39129fbbf,1794847126,2026-11-16T16:38:46.060056+00:00,227
+round-003,tampered,iot/device/command/experiment-v3/round-003,64f6c951-881d-447d-a8d8-4ee39129fbbf,1794847126,2026-11-16T16:38:46.111116+00:00,228
+round-003,expired,iot/device/command/experiment-v3/round-003,7f855b46-4863-4f7a-918f-72233349b916,1794847006,2026-11-16T16:38:46.161821+00:00,227

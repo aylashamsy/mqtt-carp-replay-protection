@@ -1,0 +1,4 @@
+step,scenario,publish_topic,decision,reason,device_state,processing_time_ms,expected_decision,expected_reason,expected_state,passed,timestamp_utc
+1,allowed_off,iot/device/command/physical/esp32,ACCEPTED,valid_command,OFF,5.74,ACCEPTED,valid_command,OFF,True,2026-12-01T17:03:43.572823+00:00
+2,allowed_on,iot/device/command/physical/esp32,ACCEPTED,valid_command,ON,5.095,ACCEPTED,valid_command,ON,True,2026-12-01T17:03:43.821848+00:00
+3,same_signed_payload_on_alternate_topic,iot/device/command/physical/esp32/alternate,REJECTED,invalid_topic,ON,0.142,REJECTED,invalid_topic,ON,True,2026-12-01T17:03:43.840129+00:00

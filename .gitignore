@@ -1,0 +1,35 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets.h
+*.pem
+*.key
+
+# Runtime databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Captured MQTT messages
+data/captured_message*.json
+data/runtime_backup/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp

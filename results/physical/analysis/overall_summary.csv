@@ -1,0 +1,3 @@
+firmware,n,accepted,rejected,passes,mean_ms,median_ms,stdev_ms,min_ms,max_ms
+baseline,400,400,0,400,0.694218,0.687000,0.015731,0.681000,0.759000
+protected,400,100,300,400,1.619810,1.579000,0.071738,1.540000,1.891000

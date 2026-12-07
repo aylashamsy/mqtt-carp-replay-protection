@@ -1,0 +1,5 @@
+timestamp_utc,scenario,decision,reason,processing_time_ms,payload_size_bytes,mqtt_topic
+2026-11-16T12:21:59.949486+00:00,fresh,ACCEPTED,command_executed,0.0401,166,iot/device/command/round-001/fresh
+2026-11-16T12:22:00.000306+00:00,replay,ACCEPTED,command_executed,0.0198,166,iot/device/command/round-001/replay
+2026-11-16T12:22:00.050811+00:00,tampered,ACCEPTED,command_executed,0.016,167,iot/device/command/round-001/tampered
+2026-11-16T12:22:00.103180+00:00,expired,ACCEPTED,command_executed,0.0285,166,iot/device/command/round-001/expired
